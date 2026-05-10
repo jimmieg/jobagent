@@ -21,7 +21,7 @@ CareerFit is a full-stack web application that analyzes a user's resume against 
 ## Features
 
 - Upload resume as a PDF — text is extracted automatically
-- Search real job listings via the Adzuna API by title and location
+- Search real job listings via the Adzuna API by title and location, or paste any job description directly into the textarea
 - Thin description detection — warns users when a listing is too vague for reliable scoring
 - Three-agent AI pipeline: Extractor → Matcher → Strategist
 - Description enrichment layer — injects role-specific hard skills when Adzuna returns truncated listings
@@ -161,7 +161,7 @@ Frontend runs at: `http://localhost:3000`
 ### POST /api/analyze
 Accepts `multipart/form-data`:
 - `resume` — PDF file
-- `job_description` — job description as plain text
+- `job_description` - Job descriptions can be sourced from the Adzuna search integration or pasted directly from any external source
 - `job_title` — job title string (sent separately from Adzuna selection for accurate enrichment)
 
 ### GET /api/jobs
