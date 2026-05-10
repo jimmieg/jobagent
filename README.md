@@ -206,7 +206,7 @@ Edit `THRESHOLDS` in `backend/agents/strategy_agent.py`:
 THRESHOLDS = {
     "apply": 85.0,     # score >= this → Apply Immediately
     "revise": 60.0,    # score >= this → Revise Resume
-    "acquire": 40.0,   # score >= this → Acquire Skills
+    "acquire": 30.0,   # score >= this → Acquire Skills
                        # below acquire → Skip Application
 }
 ```
