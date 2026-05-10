@@ -1,0 +1,17 @@
+# Backend
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/agents/__pycache__/
+backend/routes/__pycache__/
+backend/models/__pycache__/
+backend/utils/__pycache__/
+*.pyc
+*.db
+.DS_Store
+
+# Frontend (handled by frontend/.gitignore but adding here too)
+frontend/node_modules/
+frontend/.next/
+
+instructionalVids/
